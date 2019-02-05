@@ -1,6 +1,6 @@
 Welcome to the DesignView wiki!
 
-DesignView是一个通过前置custom加mode的配合,自定义gui的插件.
+DesignView是一个通过前置**custom**加**mod**的配合,自定义gui的插件.
 
 # 如何新建Gui
 

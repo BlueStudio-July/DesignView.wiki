@@ -8,6 +8,7 @@ clickstatus 又为 打开条件 点击条件
          status: 条件表达式  
          nobadCommands: 未达到条件以本插件的格式来执行操作
        节点名:
+        ..............
          
 
 可以

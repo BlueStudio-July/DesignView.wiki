@@ -25,9 +25,11 @@ gui文件内容
 
     opencmd = 打开命令 (支持多个 用逗号隔开)
 
-    clickstatus = Gui打开条件 ([点击查看](https://github.com/BlueStudio-July/DesignView/wiki/Clickstatus))
+    clickstatus = Gui打开条件
 
     items = 组件集合
+
+Gui打开条件设置方法: ([点击查看](https://github.com/BlueStudio-July/DesignView/wiki/Clickstatus))
 
 ## 新建组件
 

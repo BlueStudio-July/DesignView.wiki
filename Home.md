@@ -4,7 +4,9 @@ DesignView是一个通过前置**custom**加**mod**的配合,自定义gui的插�
 
 # 如何新建Gui
 
-在plugins/DesignView/GuiFolder/下新建 gui名.yml 文件 :100:
+在plugins/DesignView/GuiFolder/下新建 gui名.yml 文件 
+
+
 打开后阅读下列解析gui文件 进行编写自己的Gui!.
 
 # 解析example文件

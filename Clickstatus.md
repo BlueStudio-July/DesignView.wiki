@@ -19,6 +19,7 @@ clickstatus 又为 打开条件 点击条件
       >= 大于或等于
       <= 小于或等于
 
+
 # Gui打开条件格式写法
 
      clickstatus:
@@ -49,3 +50,6 @@ clickstatus 又为 打开条件 点击条件
 
 按照这样上面.....的格式即可继续写下去 判断条件的优先级越高越早
 
+### 本插件Commands格式
+
+[点击查看格式](https://github.com/BlueStudio-July/DesignView/wiki/Commands)
